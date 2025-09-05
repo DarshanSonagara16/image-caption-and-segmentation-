@@ -1,0 +1,11 @@
+accuracy: 0.7796505689620972
+vocab_size: 128
+training_completed: True
+model_type: enhanced_caption_model
+training_time_hours: 22.03675599694252
+epochs_per_repetition: 20
+total_repetitions: 10
+target_accuracy: 0.9
+batch_size: 32
+learning_rate: 0.001
+max_samples: 50000
